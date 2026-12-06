@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Nana Khadija 💜</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap');
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{
+    font-family:'Poppins',sans-serif;
+    background: linear-gradient(180deg,#0F1B5A 0%, #2A1A8A 35%, #6A4DFF 65%, #C5B3FF 100%);
+    color:#fff; overflow-x:hidden; text-align:center;
+  }
+  .heart{position:fixed;top:-20px;animation:fall linear infinite;z-index:1;opacity:.9}
+  @keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+  .container{max-width:800px;margin:0 auto;padding:20px;position:relative;z-index:2}
+  .badge{background:#fff;color:#2A1A8A;padding:8px 18px;border-radius:50px;font-size:13px;font-weight:600;letter-spacing:1px;display:inline-block;margin-top:20px}
+  h1{font-family:'Playfair Display',serif;font-size:48px;line-height:1.05;margin:18px 0 10px}
+  h1 span{color:#FFD6F5}
+  p.sub{font-size:17px;line-height:1.6;opacity:.95}
+  .photo-card{
+    background:rgba(255,255,255,.95);padding:14px 14px 18px;border-radius:28px;
+    margin:28px auto;max-width:380px;transform:rotate(-2deg);
+    box-shadow:0 20px 50px rgba(0,0,0,.35);color:#1A237E;
+  }
+  .photo-card img{width:100%;border-radius:20px;object-fit:cover;aspect-ratio:4/5}
+  .photo-card b{font-family:'Playfair Display',serif;font-size:26px;display:block;margin-top:10px}
+  .photo-card span{font-size:14px;color:#6A4DFF}
+  .card{
+    background:rgba(255,255,255,.96);color:#1A237E;border-radius:28px;
+    padding:28px 24px;margin:22px 0;text-align:left;
+    box-shadow:0 15px 35px rgba(0,0,0,.2);
+  }
+  .card h2{font-family:'Playfair Display',serif;font-size:28px;margin-bottom:12px;color:#2A1A8A}
+  .card p{font-size:16px;line-height:1.7;color:#333}
+  .love-btn{
+    background:#1A237E;color:#fff;border:none;padding:16px 26px;border-radius:50px;
+    font-size:17px;font-weight:600;width:100%;margin-top:16px;cursor:pointer;
+    box-shadow:0 10px 25px rgba(26,35,126,.4);
+  }
+  .love-btn.purple{background:#7B61FF}
+  .love-btn.pink{background:#E91E8A}
+  #message{font-size:18px;line-height:1.6;margin-top:16px;color:#2A1A8A;font-weight:600;min-height:60px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+  .reason{background:#EDE9FF;border-radius:18px;padding:16px;text-align:center}
+  .reason b{font-size:32px;display:block}
+  .reason p{font-size:13.5px;line-height:1.5;margin-top:6px}
+  .affirmation{
+    background:linear-gradient(135deg,#7EC8FF,#C5B3FF);
+    color:#0F1B5A;border-radius:20px;padding:20px;font-size:18px;font-weight:600;line-height:1.5;
+  }
+  .footer{padding:30px 10px 50px;opacity:.9;font-size:14px}
+  .big-heart{font-size:60px;animation:beat 1.2s infinite}
+  @keyframes beat{0%,100%{transform:scale(1)}50%{transform:scale(1.25)}}
+  @media(max-width:500px){h1{font-size:36px}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <div class="badge">✦ MADE WITH ALL MY HEART ✦</div>
+  <h1>For The Most<br><span>Beautiful Nana Khadija</span><br>In My World</h1>
+  <p class="sub">You are wearing blue and purple today,<br>but you make my whole world colourful every day.</p>
+
+  <div class="photo-card">
+    <img src="images/nana.jpg" alt="Nana Khadija">
+    <b>Nana Khadija 💜</b>
+    <span>Today • Tomorrow • Always</span>
+  </div>
+
+  <div class="card">
+    <h2>💌 A Love Letter For You, Nana Khadija</h2>
+    <p>My dearest Nana Khadija,</p>
+    <p style="margin-top:10px">I made this little website just for you because ordinary words are not enough. Every time I see your smile, my heart does something it has never done before. You are calm, you are beautiful, you are kind, and you are mine.</p>
+    <p style="margin-top:10px">I don't just love you for how you look — though you look like a queen in this blue and purple. I love you for how you make me feel. Safe. Happy. Seen. Loved.</p>
+    <p style="margin-top:10px">If I could give you one thing, it would be the ability to see yourself through my eyes. Then you would understand how truly beautiful you are, Nana Khadija.</p>
+    <p style="margin-top:12px"><b>Forever yours,<br>Dr. Shanawi Auwalu ❤️</b></p>
+  </div>
+
+  <div class="card">
+    <h2>✨ Daily Affirmation For You, Nana Khadija</h2>
+    <div class="affirmation" id="affirmation">Nana Khadija, you are loved more than you know, and more than words can ever explain.</div>
+    <button class="love-btn purple" onclick="nextAffirmation()">Give Me Another Affirmation 💜</button>
+  </div>
+
+  <div class="card">
+    <h2>💙 6 Things I Love About You, Nana Khadija</h2>
+    <div class="grid">
+      <div class="reason"><b>😍</b><p><strong>Your Smile</strong><br>It can fix my worst day in one second.</p></div>
+      <div class="reason"><b>👑</b><p><strong>Your Beauty</strong><br>You don't even try, you just shine.</p></div>
+      <div class="reason"><b>🫶</b><p><strong>Your Heart</strong><br>So soft, so kind, so pure.</p></div>
+      <div class="reason"><b>😂</b><p><strong>Your Laugh</strong><br>My favourite sound in the world.</p></div>
+      <div class="reason"><b>💜</b><p><strong>Your Presence</strong><br>Even silence feels beautiful with you.</p></div>
+      <div class="reason"><b>🌸</b><p><strong>Your Style</strong><br>Blue and purple never looked this good on anyone.</p></div>
+    </div>
+  </div>
+
+  <div class="card" style="text-align:center">
+    <h2>Nana Khadija, Do You Love Me? 🥺</h2>
+    <p style="text-align:center">Be honest... I already know the answer.</p>
+    <button class="love-btn" onclick="yesLove()">Yes, I Love You So Much 💙</button>
+    <button class="love-btn pink" onclick="noLove()">No 😭</button>
+    <div id="message"></div>
+  </div>
+
+  <div class="footer">
+    <div class="big-heart">💜</div>
+    <p style="margin-top:10px">Made for you, Nana Khadija, with love, by Dr. Shanawi Auwalu<br>Blue like your dress, Purple like your head-tie, Beautiful like you.</p>
+  </div>
+</div>
+
+<script>
+  const affirmations = [
+    "Nana Khadija, you are loved more than you know, and more than words can ever explain.",
+    "Nana Khadija, you are the calm in my storm and the light in my darkest days.",
+    "Nana Khadija, you deserve all the love, all the softness, and all the happiness in this world.",
+    "Nana Khadija, you are not just beautiful. You are beautiful inside and out.",
+    "Nana Khadija, I am so proud of the woman you are becoming.",
+    "Nana Khadija, no matter what happens, I will always choose you. Again and again.",
+    "Nana Khadija, you make ordinary days feel like celebrations.",
+    "Nana Khadija, you are my answered prayer."
+  ];
+  let i = 0;
+  function nextAffirmation(){
+    i = (i+1) % affirmations.length;
+    document.getElementById('affirmation').innerText = affirmations[i];
+  }
+  function yesLove(){
+    document.getElementById('message').innerHTML = "I KNEW IT! 😍💜<br>Then it's official, Nana Khadija. You are mine, and I am yours. Forever.";
+  }
+  function noLove(){
+    document.getElementById('message').innerHTML = "Hmm... try again 😏<br>That button is lying. Click the blue one, Nana Khadija.";
+  }
+  const emojis = ['💜','💙','💖','✨','🌸'];
+  for(let k=0;k<25;k++){
+    let s=document.createElement('div');
+    s.className='heart';
+    s.innerText=emojis[Math.floor(Math.random()*emojis.length)];
+    s.style.left=Math.random()*100+'vw';
+    s.style.fontSize=(14+Math.random()*18)+'px';
+    s.style.animationDuration=(3+Math.random()*4)+'s';
+    s.style.animationDelay=(Math.random()*4)+'s';
+    document.body.appendChild(s);
+  }
+</script>
+</body>
+      </html>
